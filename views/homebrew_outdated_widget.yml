@@ -1,0 +1,16 @@
+type: button
+widget_id: homebrew-outdated-widget
+api_url: /module/homebrew_info/get_outdated_count
+i18n_title: homebrew_info.homebrew_needs_update
+icon: fa-exclamation-triangle
+listing_link: /show/listing/homebrew_info/homebrew_info
+i18n_tooltip: homebrew_info.tooltips.needs_update
+buttons:
+  - label: needs_update
+    i18n_label: homebrew_info.needs_update
+    class: btn-danger
+    search_component: homebrew_needs_update_needs_update
+  - label: up_to_date
+    i18n_label: homebrew_info.up_to_date
+    class: btn-success
+    search_component: homebrew_needs_update_up_to_date

@@ -1,0 +1,16 @@
+type: button
+widget_id: outdated-packages-widget
+api_url: /module/homebrew_info/get_outdated_packages_yes_no
+i18n_title: homebrew_info.outdated_packages_yes_no
+icon: fa-clock-o
+listing_link: /show/listing/homebrew_info/homebrew_info
+i18n_tooltip: homebrew_info.tooltips.outdated_packages
+buttons:
+  - label: yes
+    i18n_label: yes
+    class: btn-danger
+    search_component: homebrew_outdated_packages_yes
+  - label: no
+    i18n_label: no
+    class: btn-success
+    search_component: homebrew_outdated_packages_no

@@ -32,5 +32,24 @@
     "x11": "X11",
     "xcode": "Xcode",
     "macos": "macOS",
-    "uuid": "Hardware UUID"
+    "uuid": "Hardware UUID",
+    "homebrew_repository_status": "Repository Status",
+    "homebrew_outdated_count": "Outdated Packages Count",
+    "homebrew_outdated_packages": "Outdated Packages",
+    "homebrew_needs_update": "Homebrew Outdated",
+    "outdated_packages_yes_no": "Outdated Packages",
+    "report": "Homebrew Info Report",
+    "up_to_date": "Up to Date",
+    "needs_update": "Needs Update",
+    "no_outdated_packages": "No Outdated Packages",
+    "some_outdated_packages": "Some Outdated Packages",
+    "many_outdated_packages": "Many Outdated Packages",
+    "tooltips": {
+        "version": "Distribution of Homebrew versions across clients",
+        "needs_update": "Clients with Homebrew that needs updating",
+        "outdated_packages": "Clients with outdated Homebrew packages"
+    },
+    "yes": "Yes",
+    "no": "No",
+    "unknown": "Unknown"
 }

@@ -1,3 +1,4 @@
+icon: fa-mug-hot
 client_tabs:
     homebrew_info-tab:
         view: homebrew_info_tab
@@ -6,3 +7,17 @@ listings:
     homebrew_info:
         view: homebrew_info_listing
         i18n: homebrew_info.clienttitle
+widgets:
+    homebrew_version:
+        view: homebrew_version_widget
+        i18n: homebrew_info.homebrew_version
+    homebrew_outdated:
+        view: homebrew_outdated_widget
+        i18n: homebrew_info.homebrew_needs_update
+    outdated_packages:
+        view: outdated_packages_widget
+        i18n: homebrew_info.homebrew_outdated_count
+reports:
+    homebrew:
+        view: homebrew_report
+        i18n: homebrew_info.report

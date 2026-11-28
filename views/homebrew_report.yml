@@ -1,0 +1,6 @@
+i18n_title: homebrew_info.report
+
+row1:
+    homebrew_version: {  }
+    homebrew_outdated: {  }
+    outdated_packages: {  }
