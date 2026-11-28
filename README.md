@@ -22,6 +22,7 @@ Table Schema
 * command_line_tools - varchar(255) - Command line tools version
 * cpu - varchar(255) - Quick general information about the CPU
 * git - varchar(255) - Version and path of Git used by brew
+* curl - varchar(255) - Curl version used by Homebrew
 * clang - varchar(255) - Clang version
 * java - varchar(255) - Java path and version
 * perl - varchar(255) - Path to perl
@@ -33,6 +34,12 @@ Table Schema
 * core_cask_tap - varchar(255) - Cask tap URL
 * homebrew_cask_opts - varchar(255) - Homebrew cask options
 * homebrew_make_jobs - varchar(255) - Homebrew make jobs count
+* homebrew_git_config_file - varchar(255) - Homebrew git config file path
+* homebrew_noanalytics_this_run - varchar(255) - Homebrew analytics disabled for this run
 * rosetta_2 - varchar(255) - Using Rosetta 2
+* homebrew_repository_status - varchar(255) - Repository update status (Up to date/Updates available)
+* homebrew_outdated_count - integer - Number of packages with available updates
+* homebrew_outdated_packages - text - Comma-separated list of outdated packages
+* homebrew_needs_update - boolean - Whether Homebrew itself needs updating
 
 
