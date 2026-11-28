@@ -1,6 +1,5 @@
 {
     "name": "munkireport/homebrew_info",
     "description": "Module for munkireport.",
-    "license": "MIT",
-    "version": "1.10.0-RC1"
+    "license": "MIT"
 }
