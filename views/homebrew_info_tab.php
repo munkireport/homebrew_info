@@ -1,14 +1,4 @@
 <div id="homebrew_info-tab"></div>
-<div id="lister" style="font-size: large; float: right;">
-    <a href="/show/listing/homebrew_info/homebrew_info" title="List">
-        <i class="btn btn-default tab-btn fa fa-list-alt"></i>
-    </a>
-</div>
-<div id="report_btn" style="font-size: large; float: right;">
-    <a href="/show/report/homebrew_info/homebrew" title="Report">
-        <i class="btn btn-default tab-btn fa fa-bar-chart-o"></i>
-    </a>
-</div>
 <?php
 $enabled_modules = conf('modules', array());
 if (in_array('homebrew', $enabled_modules)):
@@ -19,7 +9,7 @@ if (in_array('homebrew', $enabled_modules)):
     </a>
 </div>
 <?php endif; ?>
-<h2><i class="fa fa-mug-hot"></i> <span data-i18n="homebrew_info.clienttitle"></span></h2>
+<h2><span data-i18n="homebrew_info.clienttitle"></span></h2>
 <div id="homebrew_info-msg" data-i18n="listing.loading" class="col-lg-12 text-center"></div>
 
 

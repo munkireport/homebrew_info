@@ -1,4 +1,3 @@
-icon: fa-mug-hot
 client_tabs:
     homebrew_info-tab:
         view: homebrew_info_tab
