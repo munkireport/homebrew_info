@@ -39,6 +39,10 @@ class Homebrew_info_model extends \Model {
         $this->rs['homebrew_cask_opts'] = null;
         $this->rs['homebrew_make_jobs'] = null;
         $this->rs['rosetta_2'] = null;
+        $this->rs['homebrew_repository_status'] = null;
+        $this->rs['homebrew_outdated_count'] = null;
+        $this->rs['homebrew_outdated_packages'] = null;
+        $this->rs['homebrew_needs_update'] = null;
 
         if ($serial) {
             $this->retrieve_record($serial);
@@ -129,8 +133,11 @@ class Homebrew_info_model extends \Model {
 
             foreach ($this->rs as $key => $value){
                 // If key does not exist in $plist, null it
-                if ( ! array_key_exists($key, $plist) || $plist[$key] == '' && $plist[$key] != '0') {
+                if (! array_key_exists($key, $plist) || $plist[$key] === null || $plist[$key] === '') {
                     $this->rs[$key] = null;
+                // PDO binds PHP false as '', which MariaDB rejects for integer/bool columns
+                } elseif (is_bool($plist[$key])) {
+                    $this->rs[$key] = (int) $plist[$key];
                 // Set the db fields to be the same as those in the plist file
                 } else {
                     $this->rs[$key] = $plist[$key];
