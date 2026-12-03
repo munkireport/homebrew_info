@@ -1,0 +1,9 @@
+type: scrollbox
+widget_id: homebrew-version-widget
+api_url: /module/homebrew_info/get_versions
+i18n_title: homebrew_info.homebrew_version
+icon: fa-beer
+listing_link: /show/listing/homebrew_info/homebrew_info
+i18n_tooltip: homebrew_info.tooltips.version
+search_key: label
+badge: count
